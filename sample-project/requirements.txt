@@ -1,0 +1,9 @@
+[REQ-001] User Login
+Description: Users must be able to log in using standard email and password credentials.
+Category: Security
+Priority: Must
+
+[REQ-002] HTTPS Connection
+Description: All network traffic should be encrypted using HTTPS protocol to protect parameters and avoid man-in-the-middle exploits.
+Category: Infrastructure
+Priority: Should

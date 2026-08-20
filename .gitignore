@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+.env
+.venv
+venv/
+ENV/
+uploads/
+
+# Node/React
+node_modules/
+dist/
+dist-ssr
+*.local
+.eslintcache
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
